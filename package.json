@@ -1,0 +1,1 @@
+{"description":"75-second event-booth mini game: pop sky drones, dodge storm decoys, chase the combo.","license":"MIT","name":"cloudbreak-reflex","private":true,"scripts":{"play":"python3 -m http.server 8000","test":"node test/logic.test.js"},"version":"1.0.0"}
