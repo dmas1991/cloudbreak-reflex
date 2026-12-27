@@ -1,0 +1,5 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Logic tests" type="NodeJSConfigurationType" application-parameters="" path-to-js-file="test/logic.test.js" working-dir="$PROJECT_DIR$">
+    <method v="2" />
+  </configuration>
+</component>
