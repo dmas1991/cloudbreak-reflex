@@ -8,12 +8,11 @@ Workflow Story bonus prize.
 I build with an AI coding agent (Muse) as my pair: I set the direction
 and approve every outward step (accounts, publishing, submissions),
 and the agent designs, writes, and tests the code in a local workspace.
-For this hackathon the project is structured as a JetBrains web
-project — the `.idea/` folder carries the module definition and run
-configurations (local static server + Node logic tests) so the whole
-thing opens cleanly in WebStorm / IntelliJ IDEA Ultimate, which is
-where I review and tweak the final build using the All Products Pack
-access from the hackathon registration.
+Honest disclosure: I did not use JetBrains tools (including WebStorm or
+IntelliJ IDEA) or Junie to build, review, or tweak this project. The
+`.idea/` folder is only included so the project can be opened in a
+JetBrains IDE if desired; it is not evidence that JetBrains tools or
+Junie were used in development.
 
 ## What the AI did well
 
